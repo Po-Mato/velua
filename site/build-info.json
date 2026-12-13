@@ -1,10 +1,13 @@
 {
-  "sourceDigest": "0aeb8f3c8dda9ea8f937f72327c94a998a104550dbe6114e9c636ffcb211bf9b",
+  "sourceDigest": "4f56779edde46edd15e13e2029d9118faaaefce4f827661d35a5087015b627b1",
+  "sourceDigestFormat": "sha256 of release source zip",
   "base": "/velua/",
-  "localTests": 350,
+  "localTests": 367,
   "verification": {
-    "postEditRelatedTests": 10,
-    "eightHourRealSaveMs": 3849
+    "browserSuite": 109,
+    "additionalTouchRegressions": 2,
+    "buildReferences": 19,
+    "layoutViewports": 15
   },
-  "change": "Bound long idle settlement, protect pre-idle saves and handle worker failures"
+  "change": "Add manual three-hit chains, perfect dodge counters, touch controls and a new title and field UI"
 }
