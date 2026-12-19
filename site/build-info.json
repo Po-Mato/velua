@@ -1,13 +1,18 @@
 {
-  "sourceDigest": "ee2ed6e197e0385c5779b2499abb029b38441cdadeea8724c51ede7b5a321d11",
+  "sourceDigest": "576be6bbf9a88b479d5d9b5d4f2d77177eb70b720b5e1119aaacec6f9733c4fd",
   "sourceDigestFormat": "sha256 of release source zip",
   "base": "/velua/",
-  "localTests": 390,
+  "localTests": 20,
   "verification": {
-    "browserSuite": 123,
-    "combatRetestAfterStarlightFix": 18,
+    "browserSuite": 20,
     "buildReferences": 21,
-    "layoutViewports": 15
+    "scope": "Star controls, first journey and active combat. Six skills tested across 12 viewport sizes.",
+    "priorRelease": {
+      "commit": "d710e81e9734fc5cc3dd454e887c6c3cfafa8dcd",
+      "unit": 390,
+      "browserSuite": 123,
+      "layoutViewports": 15
+    }
   },
-  "change": "Rescue Mori, hold to strike, collect starlight, stagger guardians and prepare gear before moving on"
+  "change": "Keep the starlight target clear of skills, prompts, and the player in portrait and landscape"
 }
