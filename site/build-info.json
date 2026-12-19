@@ -1,18 +1,18 @@
 {
-  "sourceDigest": "576be6bbf9a88b479d5d9b5d4f2d77177eb70b720b5e1119aaacec6f9733c4fd",
+  "sourceDigest": "913a1e8a1239d6fbb12502058a2cd558c6f03a2ebfd026c5dae37ba33a507443",
   "sourceDigestFormat": "sha256 of release source zip",
   "base": "/velua/",
-  "localTests": 20,
+  "localTests": 31,
   "verification": {
-    "browserSuite": 20,
+    "browserSuite": 8,
     "buildReferences": 21,
-    "scope": "Star controls, first journey and active combat. Six skills tested across 12 viewport sizes.",
+    "scope": "Compact viewports, companion cue, star reachability and multi-touch. Art and combat checks before CSS adjustment.",
+    "artAndCombatSuiteBeforeCompactCSS": 43,
     "priorRelease": {
-      "commit": "d710e81e9734fc5cc3dd454e887c6c3cfafa8dcd",
-      "unit": 390,
-      "browserSuite": 123,
-      "layoutViewports": 15
+      "commit": "3583afb45647f7733fe65b698b87d925dfee2b3e",
+      "unit": 20,
+      "browserSuite": 20
     }
   },
-  "change": "Keep the starlight target clear of skills, prompts, and the player in portrait and landscape"
+  "change": "Retry a missing sprite once, match rescue cues to the active companion and separate small-screen hit counts"
 }
