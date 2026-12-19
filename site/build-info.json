@@ -1,13 +1,13 @@
 {
-  "sourceDigest": "4f56779edde46edd15e13e2029d9118faaaefce4f827661d35a5087015b627b1",
+  "sourceDigest": "ee2ed6e197e0385c5779b2499abb029b38441cdadeea8724c51ede7b5a321d11",
   "sourceDigestFormat": "sha256 of release source zip",
   "base": "/velua/",
-  "localTests": 367,
+  "localTests": 390,
   "verification": {
-    "browserSuite": 109,
-    "additionalTouchRegressions": 2,
-    "buildReferences": 19,
+    "browserSuite": 123,
+    "combatRetestAfterStarlightFix": 18,
+    "buildReferences": 21,
     "layoutViewports": 15
   },
-  "change": "Add manual three-hit chains, perfect dodge counters, touch controls and a new title and field UI"
+  "change": "Rescue Mori, hold to strike, collect starlight, stagger guardians and prepare gear before moving on"
 }
